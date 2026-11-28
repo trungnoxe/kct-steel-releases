@@ -1,0 +1,13 @@
+{
+  "app": "KCTSTEELTOOLS",
+  "version": "0.1.1",
+  "file": "releases/kct_steel_0.1.1.rbz",
+  "sha256": "96b6444e293e3c3f85ebf72f5ca0a830b867589f0742ba7f5551fb939b43fb59",
+  "size": 11657260,
+  "bat_buoc": true,
+  "min_version": "0.1.1",
+  "ts": 1795854032,
+  "ghi_chu": "",
+  "ngay": "28/11/2026",
+  "sig": "a8376a672b8f36fa60a9403200e3675590d517b79a84645909420243cf01b760c0e5c9cc78afbbe2cefd727969f3e6f0e09d1f9c9796d2f064e676a2237b540a"
+}
