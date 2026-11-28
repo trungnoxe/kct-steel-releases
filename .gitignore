@@ -1,0 +1,7 @@
+# Kho CÔNG KHAI: chỉ cho phép manifest + gói đã mã hoá. Mọi thứ khác bị bỏ qua.
+*
+!.gitignore
+!README.md
+!manifest.json
+!releases/
+!releases/*.rbz
