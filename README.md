@@ -1,8 +1,26 @@
 # KCT Steel Tools — Plugin SketchUp cho kết cấu thép
 
+![KCT Steel Tools](images/banner.jpg)
+
 🇻🇳 [Tiếng Việt](#tiếng-việt) · 🇬🇧 [English](#english)
 
 > Liên hệ mua bản quyền / License: **Nguyễn Chí Trung** · SĐT/Zalo **0977 720 691** · Facebook <https://www.facebook.com/chitrung.name.vn>
+
+### Hình ảnh / Gallery
+
+Mọi hình dưới đây đều dựng tự động bằng **tab DC** từ thông số mặc định. Mỗi quy cách thép một màu, đúng như trong SketchUp.
+*All models below were generated automatically by the **DC tab** from default parameters; each steel size has its own colour, as shown in SketchUp.*
+
+| | |
+|:---:|:---:|
+| ![Trụ đỡ 4 cột](images/tru_do.jpg) | ![Giàn không gian 4 cánh](images/gian.jpg) |
+| **Trụ đỡ 4 cột, giằng ống chữ X** · *4-column support tower, X pipe bracing* | **Giàn không gian 4 cánh** · *4-chord space truss* |
+| ![Cầu thang thẳng](images/cau_thang.jpg) | ![Chiếu nghỉ / sàn thao tác](images/chieu_nghi.jpg) |
+| **Cầu thang thẳng, dầm C, bậc tấm nhám** · *Straight stair, C stringers, chequer-plate treads* | **Chiếu nghỉ / sàn thao tác có lan can** · *Landing / platform with railings* |
+| ![Khung băng tải](images/bang_tai.jpg) | ![Lan can gấp khúc](images/lan_can.jpg) |
+| **Khung băng tải: con lăn, lối đi, lan can** · *Conveyor frame: idlers, walkway, railings* | **Lan can theo đường gấp khúc** · *Railing along a polyline* |
+| ![Thang xoắn quanh silo](images/thang_xoan.jpg) | ![Gối đỡ](images/goi_do.jpg) |
+| **Thang xoắn quanh silo** · *Spiral stair around a silo* | **Gối đỡ có bu lông, sườn** · *Bearing with bolts and stiffeners* |
 
 ---
 

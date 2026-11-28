@@ -5,3 +5,6 @@
 !manifest.json
 !releases/
 !releases/*.rbz
+!images/
+!images/*.jpg
+!images/*.png
