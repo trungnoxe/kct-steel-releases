@@ -8,3 +8,6 @@
 !images/
 !images/*.jpg
 !images/*.png
+# Tài khoản online: gói ký số ĐÃ MÃ HOÁ theo Machine ID (kct_tai_khoan.py)
+!tai_khoan/
+!tai_khoan/*.kacl
