@@ -1,13 +1,13 @@
 {
   "app": "KCTSTEELTOOLS",
-  "version": "0.1.10",
-  "file": "releases/kct_steel_0.1.10.rbz",
-  "sha256": "b768441f5839f9b08dce8738395e0083b3728285412584b554249d8905f90321",
-  "size": 14955359,
+  "version": "0.1.11",
+  "file": "releases/kct_steel_0.1.11.rbz",
+  "sha256": "93476511a0233bca808372f923706d153aa4468191ee22130aab66f408eb67a1",
+  "size": 14998372,
   "bat_buoc": true,
-  "min_version": "0.1.10",
-  "ts": 1797238373,
+  "min_version": "0.1.11",
+  "ts": 1797302578,
   "ghi_chu": "",
-  "ngay": "14/12/2026",
-  "sig": "60feee1d0fa42f48e80a3c22edf4a151a9dc06986e6d5714636c91e2579d36885c2c8262b04d0bd7fa89ab2b3f79d031ee9b93b16189c567a37aac7ed1dffd0a"
+  "ngay": "15/12/2026",
+  "sig": "f0c2c39acd8bfc123ed56661d51f64f0c7526143d58110eb31f5c5d4199d398acccbb4768511406ee4d41ac5991e86b521ab7a04e0d9898068170b025fedf307"
 }
